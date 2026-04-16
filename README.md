@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VoiceCheck: Brand Voice Consistency Scorer
 
-## Getting Started
+VoiceCheck is an AI-powered tool that helps content teams, brand managers, and agencies maintain a consistent brand voice across all their content. It builds a unique "voice fingerprint" from your best writing and then scores new content against it, providing actionable, line-level annotations.
 
-First, run the development server:
+## Features
+
+- **Voice Fingerprinting:** Build a stylistic DNA profile of your brand from 3–15 samples.
+- **Consistency Scoring:** Get a 0–100 score for any new piece of content.
+- **Dimensional Breakdown:** See how your content performs across 8 key voice dimensions (Tone, Rhythm, Vocabulary, etc.).
+- **Line-Level Annotations:** Exactly where and why your voice drifts, highlighted directly on your text.
+- **Stateless & Private:** Your data is stored locally in your browser. No accounts needed.
+
+## Quick Start (Self-Hosting in 15 Minutes)
+
+### Prerequisites
+
+- Node.js 20+ and npm
+- A Google Gemini API Key ([Get one here](https://aistudio.google.com/app/apikey))
+
+### 1. Clone and Install
+
+```bash
+git clone https://github.com/your-repo/voicecheck.git
+cd voicecheck
+npm install
+```
+
+### 2. Configure Environment Variables
+
+Create a `.env.local` file in the root directory:
+
+```env
+# Required: Your Google Gemini API Key
+GEMINI_API_KEY=your_api_key_here
+
+# Optional: Feature Flags & Limits
+NEXT_PUBLIC_MAX_SAMPLES=15
+NEXT_PUBLIC_MAX_CONTENT_WORDS=5000
+```
+
+### 3. Run Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description | Required |
+|---|---|---|
+| `GEMINI_API_KEY` | Your Google Gemini API Key (Gemini 1.5 Pro). | Yes |
+| `NEXT_PUBLIC_MAX_SAMPLES` | Max number of samples allowed for fingerprinting (default: 15). | No |
+| `NEXT_PUBLIC_MAX_CONTENT_WORDS` | Max word count for content being scored (default: 5000). | No |
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js 15 (App Router)
+- **AI:** Google Gemini 1.5 Pro
+- **Styling:** Tailwind CSS v4
+- **Components:** shadcn/ui
+- **State:** Zustand + LocalStorage
+- **Validation:** Zod
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Development & Testing
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Unit Tests
+```bash
+npm test
+```
 
-## Deploy on Vercel
+### End-to-End Tests (Playwright)
+```bash
+npm run test:e2e
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

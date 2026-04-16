@@ -1,0 +1,71 @@
+{
+  "id": "0798b38b-2b5d-49cd-bf6c-1ccb1c86af93",
+  "name": "Stripe Demo Voice",
+  "created_at": "2026-04-15T09:32:18.360Z",
+  "sample_count": 10,
+  "dimensions": {
+    "tone": {
+      "primary": "technical",
+      "distribution": {
+        "formal": 0.3,
+        "conversational": 0.2,
+        "technical": 0.4,
+        "playful": 0.1
+      },
+      "description": "The voice balances high-level technical precision with a clear, professional accessibility that avoids jargon-heavy density."
+    },
+    "sentence_rhythm": {
+      "avg_length": 18,
+      "short_pct": 0.2,
+      "medium_pct": 0.6,
+      "long_pct": 0.2,
+      "description": "Sentences are structured with a steady, rhythmic flow that prioritizes clarity and logical progression over complexity."
+    },
+    "vocabulary_tier": {
+      "flesch_kincaid_grade": 11.5,
+      "latinate_ratio": 0.35,
+      "description": "The vocabulary is sophisticated and business-oriented, utilizing industry-specific terms like infrastructure, latency, and compliance."
+    },
+    "emotional_register": {
+      "primary": "aspirational",
+      "secondary": "authoritative",
+      "description": "The tone is visionary and confident, positioning the brand as a foundational architect of the global internet economy."
+    },
+    "structural_patterns": {
+      "avg_paragraph_length": 2,
+      "uses_lists": true,
+      "uses_rhetorical_questions": false,
+      "uses_direct_address": true,
+      "description": "Content is organized into concise, punchy blocks that often use em-dashes to provide additional context or scope."
+    },
+    "punctuation_personality": {
+      "em_dash_frequency": "frequent",
+      "oxford_comma": true,
+      "exclamation_tolerance": "none",
+      "description": "Punctuation is used precisely to manage complex lists and parenthetical asides, maintaining a clean and serious aesthetic."
+    },
+    "person_pov": {
+      "first_person_pct": 0.4,
+      "second_person_pct": 0.1,
+      "third_person_pct": 0.5,
+      "description": "The voice shifts between an objective third-person corporate identity and a collective first-person 'we' to build partnership."
+    },
+    "brand_lexicon": {
+      "preferred_terms": [
+        "infrastructure",
+        "GDP of the internet",
+        "developer-first",
+        "scalability",
+        "unified API"
+      ],
+      "avoided_terms": [
+        "cheap",
+        "simple",
+        "middleman",
+        "basic"
+      ],
+      "description": "The lexicon focuses on growth, foundational stability, and the empowerment of developers and global enterprises."
+    }
+  },
+  "summary": "Stripe’s brand voice is authoritative, visionary, and technically grounded, characterized by a 'builder' mentality. It combines the precision of a developer-first tool with the high-level strategic language of a global financial institution."
+}
